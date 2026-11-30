@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm iazkue</h1>
-<h3 align="center>computer engineer working at Mondragon Unibertsitatea: @iazkuem</h3>
+<h3 align="center">computer engineer working at Mondragon Unibertsitatea: @iazkuem</h3>
 
 - 📫 How to reach me **iazkue@ni.eus**
 
